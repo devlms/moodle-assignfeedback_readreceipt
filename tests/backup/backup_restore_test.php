@@ -24,6 +24,8 @@ global $CFG;
 require_once($CFG->libdir . '/phpunit/classes/restore_date_testcase.php');
 require_once($CFG->dirroot . '/mod/assign/tests/generator.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\backup_assignfeedback_readreceipt_subplugin::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\restore_assignfeedback_readreceipt_subplugin::class)]
 /**
  * Backup and restore of read receipts.
  *

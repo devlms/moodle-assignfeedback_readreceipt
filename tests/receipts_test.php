@@ -23,6 +23,8 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once($CFG->dirroot . '/mod/assign/tests/generator.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\assign_feedback_readreceipt::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\assignfeedback_readreceipt\receipts::class)]
 /**
  * Tests for feedback read receipts.
  *

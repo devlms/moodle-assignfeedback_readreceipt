@@ -25,6 +25,7 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once($CFG->dirroot . '/mod/assign/tests/generator.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\assignfeedback_readreceipt\privacy\provider::class)]
 /**
  * Privacy tests for read receipts.
  *
